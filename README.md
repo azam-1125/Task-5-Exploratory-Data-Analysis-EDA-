@@ -42,7 +42,6 @@ The analysis followed a structured approach based on the task's mini-guide, comb
 1. **Sex is the Dominant Predictive Factor** 🧍‍♀️:
    
 *  **Finding**: The correlation checks (Heatmap) and comparison plots (Boxplots/Bar charts) show an overwhelming relationship between Sex and Survival.
-
 *  **Actionable Insight**: The survival rate for females is drastically higher than for males. This feature is the most critical to use in any subsequent predictive model.
 
 2. **Significant Data Quality Issues Exist** 🕵️:
